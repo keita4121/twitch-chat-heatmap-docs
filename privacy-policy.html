@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>チャットヒートマップ for Twitch プライバシーポリシー / Privacy Policy</title>
+    <style>
+      body { max-width: 760px; margin: 40px auto; padding: 0 20px; font: 15px/1.8 system-ui, -apple-system, 'Hiragino Sans', sans-serif; color: #222; }
+      h1 { font-size: 22px; }
+      h2 { font-size: 17px; margin-top: 2em; }
+      hr { margin: 3em 0; border: 0; border-top: 1px solid #ddd; }
+    </style>
+  </head>
+  <body>
+    <h1>チャットヒートマップ for Twitch プライバシーポリシー</h1>
+    <p>最終更新日：2026年12月14日</p>
+
+    <h2>収集する情報</h2>
+    <p>本拡張機能は、利用者の個人情報を収集・送信・販売しません。開発者が運営するサーバーはなく、解析データを開発者が受け取ることもありません。</p>
+
+    <h2>通信先</h2>
+    <p>Twitch の VOD（アーカイブ）ページを開いたとき、チャットの盛り上がりを計算するため、利用者のブラウザから Twitch のサーバー（gql.twitch.tv）へ、その VOD のチャットリプレイを問い合わせます。送るのは VOD の ID と再生位置だけで、Twitch のログイン情報（認証トークン・Cookie）は送りません。受け取ったデータのうち、コメントの投稿時刻だけを使い、本文や投稿者名は利用・保存しません。</p>
+
+    <h2>端末内に保存する情報</h2>
+    <ul>
+      <li>表示設定（表示のオン/オフ、不透明度、高さ、色、精度）：chrome.storage.sync</li>
+      <li>VOD ごとの解析結果（時間帯ごとのコメント数。最大 300 件）：chrome.storage.local</li>
+    </ul>
+    <p>解析結果は拡張機能のポップアップの「保存した解析結果を削除」でいつでも削除できます。拡張機能を削除すると、すべて消去されます。</p>
+
+    <h2>第三者への提供</h2>
+    <p>上記の Twitch への問い合わせ以外に、第三者へデータを送ることはありません。</p>
+
+    <h2>その他</h2>
+    <p>本拡張機能は非公式ツールであり、Twitch Interactive, Inc. とは関係ありません。</p>
+
+    <hr />
+
+    <h1>Chat Heatmap for Twitch — Privacy Policy</h1>
+    <p>Last updated: December 14, 2026</p>
+    <h2>Data collection</h2>
+    <p>This extension does not collect, transmit, or sell any personal information. There is no developer-operated server, and the developer never receives any data.</p>
+    <h2>Network requests</h2>
+    <p>When you open a Twitch VOD page, your browser asks Twitch's servers (gql.twitch.tv) for that VOD's chat replay in order to compute chat activity. Only the VOD ID and playback offsets are sent; your Twitch login credentials (auth token, cookies) are not. Only the timestamps of chat messages are used; message text and usernames are neither used nor stored.</p>
+    <h2>Data stored on your device</h2>
+    <ul>
+      <li>Display settings (on/off, opacity, height, color, accuracy): chrome.storage.sync</li>
+      <li>Per-VOD analysis results (message counts per time range, up to 300 VODs): chrome.storage.local</li>
+    </ul>
+    <p>You can delete saved results at any time from the popup ("Delete saved results"). Removing the extension deletes everything.</p>
+    <h2>Third parties</h2>
+    <p>No data is sent to any third party other than the Twitch requests described above.</p>
+    <h2>Other</h2>
+    <p>This is an unofficial tool and is not affiliated with Twitch Interactive, Inc.</p>
+  </body>
+</html>
